@@ -1,0 +1,24 @@
+ 🎯 Number Guessing Game
+
+A simple interactive number guessing game developed using Python.
+
+   🎮 Game Description
+The computer randomly generates a secret number between **1 and 100**. Your goal is to guess the number before running out of points!
+
+   ⚙️ Game Rules
+- You start with **100 points**.
+- Each incorrect guess reduces your score by **10 points**.
+- If your guess is too high, the game tells you to go lower.
+- If your guess is too low, the game tells you to go higher.
+- You lose when your score reaches zero.
+- Guess the secret number correctly to win!
+
+   🧠 What I Practiced
+- Generating random numbers with `random.randint()`
+- Using `while` loops
+- Conditional statements (`if`, `elif`, `else`)
+- Validating user input with `isdigit()`
+- Converting strings to integers
+- Controlling loops with `break` and `continue`
+
+**Level:** Beginner
