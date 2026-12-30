@@ -1,6 +1,6 @@
 # Python-Projects-Journey
 my journey from beginner to advanced Python developer
-# Python Projects Journey 🐍
+
 A collection of Python projects developed to strengthen my programming skills, problem-solving abilities, and algorithmic thinking.
 
 ## Project Levels
